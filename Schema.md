@@ -58,7 +58,9 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `listing_id` references `listings`
-+ index on `[:listing_id, :start_date, :end_date]`
++ index on `listing_id`
++ index on `start_date` 
++ index on `end_date`
 
 ## `bookings`
 | column name       | data type | details                        |
@@ -73,4 +75,7 @@
 
 + `user_id` references `users`  
 + `listing_id` references `listings`
-+ index on `[:user_id, :listing_id, :start_date, :end_date]`
++ index on `user_id` 
++ index on `listing_id`
++ index on `start_date`
++ index on `end_date`
