@@ -11,7 +11,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `username, unique: true`
++ index on `username, email, unique: true`
 + index on `session_token, unique: true`
   
 ## `listings`
@@ -20,6 +20,8 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`               | string    | not null                       |
 | `location`               | string    | not null                       |
+| `lat`               | float    | not null                       |
+| `long`               | float    | not null                       |
 | `price`               | integer    | not null                       |
 | `user_id`          | integer   | not null, indexed, foreign key |
 | `images`          | array   | not null |
@@ -42,7 +44,8 @@
 
 + `user_id` references `users`  
 + `listing_id` references `listings`
-+ index on `[:listing_id, :user_id]`
++ index on `listing_id`
++ index on `user_id`
 
 ## `listing_availabilities`
 | column name       | data type | details                        |
