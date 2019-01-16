@@ -32,5 +32,8 @@ StayWithMe is a clone of AirBnB, a ubiquitously recognized platform that allows 
   + Users can:
     + leave text and star ratings on the listings they've booked
     + average ratings appear on listings  
+  + Users can't:
+    + review the same listing more than once
+
 
 ### 7. Production README (02/1/2019, 0.25 days)
