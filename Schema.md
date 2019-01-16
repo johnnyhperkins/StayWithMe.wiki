@@ -20,8 +20,8 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`               | string    | not null                       |
 | `location`               | string    | not null                       |
-| `lat`               | float    | not null                       |
-| `long`               | float    | not null                       |
+| `lat`               | float    | not null, indexed                       |
+| `long`               | float    | not null, indexed                       |
 | `price`               | integer    | not null                       |
 | `user_id`          | integer   | not null, indexed, foreign key |
 | `images`          | array   | not null |
@@ -56,7 +56,7 @@
 | `listing_id`        | integer   | not null, indexed, foreign key |    
 | `start_date`        | datetime   | not null, indexed |             
 | `end_date`        | datetime   | not null, indexed |
-| `status`        | string   | not null, indexed |             
+| `status`        | string   | not null |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
