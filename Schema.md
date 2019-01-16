@@ -30,6 +30,8 @@
 
 + `user_id` references `users`
 + index on `user_id`
++ index on `lat`
++ index on `long`
   
 ## `reviews`
 | column name       | data type | details                        |
@@ -53,7 +55,8 @@
 | `id`              | integer   | not null, primary key          |
 | `listing_id`        | integer   | not null, indexed, foreign key |    
 | `start_date`        | datetime   | not null, indexed |             
-| `end_date`        | datetime   | not null, indexed |             
+| `end_date`        | datetime   | not null, indexed |
+| `status`        | string   | not null, indexed |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
