@@ -34,6 +34,26 @@ StayWithMe is a clone of AirBnB, a ubiquitously recognized platform that allows 
     + average ratings appear on listings  
   + Users can't:
     + review the same listing more than once
-
+    + make a review on listing they haven't previously booked
 
 ### 7. Production README (02/1/2019, 0.25 days)
+
+### BONUS
+
+### Messaging and email notifications
+  + Users can:
+    + send and receive messages that update in real time (ActionCable)
+    + see when messages are read or unread  
+    + opt to receive email notifications when they've received messages on the platform
+    + receive email notifications that they're booking is confirmed or denied
+
+### User Profiles
+  + Users can:
+    + add images and edit/update profile information
+    + save listings for later review
+
+### Infinite Scrolling?
+  + Just not entirely sure where yet. Pagination on the listings is more realistic (otherwise the map would be overwhelmed with location markers)
+
+### Filtering
+  + Allow for filtering of listings based on listing home type, price, etc
