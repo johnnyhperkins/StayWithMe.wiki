@@ -15,12 +15,16 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
+| `user_id`          | integer   | not null, indexed, foreign key |
 | `title`               | string    | not null                       |
+| `thumb_img`               | string    |                     |
 | `address`               | text    | not null, indexed          |
 | `lat`               | float    | not null, indexed                       |
 | `long`               | float    | not null, indexed                       |
 | `price`               | integer    | not null, indexed                    |
-| `user_id`          | integer   | not null, indexed, foreign key |
+| `home_type`               | string    | not null, indexed                    |
+| `description`               | text    | not null, indexed                    |
+| `amenities`               | array    |                     |
 | `images`          | array   | not null |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
