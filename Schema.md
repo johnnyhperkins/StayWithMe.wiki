@@ -24,6 +24,7 @@
 | `price`               | integer    | not null, indexed                    |
 | `home_type`               | string    | not null, indexed                    |
 | `description`               | text    | not null, indexed                    |
+| `max_guests`               | integer    | not null, indexed                    |
 | `amenities`               | array    |                     |
 | `images`          | array   |  |
 | `created_at`         | datetime  | not null                       |
@@ -64,6 +65,7 @@
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `listing_id`        | integer   | not null, indexed, foreign key |
+| `guest_count`        | integer   | not null, indexed |
 | `status`        | string   | not null | 
 | `start_date`        | datetime   | not null, indexed |             
 | `end_date`        | datetime   | not null, indexed |             
