@@ -114,6 +114,6 @@
     duplicate_review: ["You cannot review the same listing twice"],
     // I'm sure I'll be adding more errors here as I go along
   },
-  session: { currentUserId: 1, sessionToken: 'erdfsdfdf3glkjs23fdflks24' }
+  session: { currentUserId: 1, currentUserName: 'Joe' }
 }
 ```
