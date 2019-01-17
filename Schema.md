@@ -25,7 +25,7 @@
 | `home_type`               | string    | not null, indexed                    |
 | `description`               | text    | not null, indexed                    |
 | `amenities`               | array    |                     |
-| `images`          | array   | not null |
+| `images`          | array   |  |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
