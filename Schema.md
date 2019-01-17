@@ -40,6 +40,7 @@
 
 + `user_id` references `users`  
 + `listing_id` references `listings`
++ index on `[:user_id, :listing_id], unique: true`
 
 ## `listing_availabilities`
 | column name       | data type | details                        |
