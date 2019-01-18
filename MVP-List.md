@@ -51,6 +51,7 @@ StayWithMe is a clone of AirBnB, a ubiquitously recognized platform that allows 
   + Users can:
     + add images and edit/update profile information
     + save listings for later review
+    + use ActionCable to instantly update and validate information when user edits profile (the way actual AirBnB does)
 
 ### Infinite Scrolling?
   + Just not entirely sure where yet. Pagination on the listings is more realistic (otherwise the map would be overwhelmed with location markers)
