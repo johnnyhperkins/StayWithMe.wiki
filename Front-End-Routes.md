@@ -15,6 +15,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/signup`
   + `SignUpForm`
 + `/search`
+  + `ListingsMap`
   + `ListingsResultsIndex`
     + `ListingsResultsIndexItem`
 + `/listings/:id`
