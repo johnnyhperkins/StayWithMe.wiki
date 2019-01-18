@@ -47,6 +47,9 @@ StayWithMe is a clone of AirBnB, a ubiquitously recognized platform that allows 
     + opt to receive email notifications when they've received messages on the platform
     + receive email notifications that they're booking is confirmed or denied
 
+### User Experience
+    + Leverage cookies and localStorage to maintain login sessions for users (keep me signed in checkbox)  
+
 ### User Profiles
   + Users can:
     + add images and edit/update profile information
