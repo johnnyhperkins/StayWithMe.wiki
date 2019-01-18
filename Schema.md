@@ -74,3 +74,37 @@
 
 + `user_id` references `users`  
 + `listing_id` references `listings`
+
+## `home_types`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`         | integer   | not null, indexed |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `listings_home_types_join`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `listing_id`         | integer   | not null, indexed, foreign_key |
+| `home_type_id`         | integer   | not null, indexed, foreign_key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `amenities`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`         | integer   | not null, indexed |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `listings_amenities_join`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `listing_id`         | integer   | not null, indexed, foreign_key |
+| `amenity_id`         | integer   | not null, indexed, foreign_key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
