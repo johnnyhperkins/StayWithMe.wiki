@@ -22,6 +22,7 @@
 | `lat`               | float    | not null, indexed                       |
 | `long`               | float    | not null, indexed                       |
 | `price`               | integer    | not null, indexed                    |
+| `home_type_id`               | integer    | not null, foreign_key, indexed |
 | `description`               | text    | not null, indexed                    |
 | `max_guests`               | integer    | not null, indexed                    |
 | `images`          | array   |  |
@@ -29,6 +30,7 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `user_id` references `users`
++ `home_type_id` references `home_types`
   
 ## `reviews`
 | column name       | data type | details                        |
@@ -80,18 +82,6 @@
 | `name`         | integer   | not null, indexed |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-
-## `listings_home_types_join`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `listing_id`         | integer   | not null, indexed, foreign_key |
-| `home_type_id`         | integer   | not null, indexed, foreign_key |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ `listing_id` references `listings`
-+ `home_type_id` references `home_types`
 
 ## `amenities`
 | column name       | data type | details                        |
