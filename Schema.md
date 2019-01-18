@@ -22,10 +22,8 @@
 | `lat`               | float    | not null, indexed                       |
 | `long`               | float    | not null, indexed                       |
 | `price`               | integer    | not null, indexed                    |
-| `home_type`               | string    | not null, indexed                    |
 | `description`               | text    | not null, indexed                    |
 | `max_guests`               | integer    | not null, indexed                    |
-| `amenities`               | array    |                     |
 | `images`          | array   |  |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -92,6 +90,9 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
++ `listing_id` references `listings`
++ `home_type_id` references `home_types`
+
 ## `amenities`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -108,3 +109,6 @@
 | `amenity_id`         | integer   | not null, indexed, foreign_key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
++ `listing_id` references `listings`
++ `amenity_id` references `amenities`
