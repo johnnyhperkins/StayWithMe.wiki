@@ -13,12 +13,12 @@
         lat: 42.948273498,
         long: 91.3123234234,
         price: 23045,
-        home_type: 'Apartment', //may need to make a separate table of home types if I get to the bonus of filtering by home type? Then have this point to an id rather than a string.
+        home_type: 2, 
         description: 'lorem ipsum lorem ipsum lorem ipsum',
         max_guests: 4,
-        amenities: ['Kitchen', 'Wifi', 'Hot Water'], // also may need to turn this into an array of ids that point to a set table of amenities with corresponding icons
-        images: ['/assets/images/listings/listing_id/abc.jpg', '/assets/images/listings/listing_id/abc2.jpg']
-        //rating? Trying to decide how I want to calculate it for search results and whether I should have a column for rating on the listing model itself, or if I should calculate it on the fly with the joins table... will need to think on it when I'm not super super tired
+        amenities: [2, 1, 4], 
+        images: ['/assets/images/listings/listing_id/abc.jpg', '/assets/images/listings/listing_id/abc2.jpg'],
+        listing_availabilities_ids: [2,4,5]
       },
       2: {
         id: 2,
@@ -29,12 +29,12 @@
         lat: 42.448273498,
         long: 91.2123234234,
         price: 403045,
-        home_type: 'Hole', 
+        home_type: 6, 
         description: 'lorem ipsum lorem ipsum lorem ipsum',
         max_guests: 1,
-        amenities: ['None'], 
-        images: ['/assets/images/listings/listing_id/abc.jpg', '/assets/images/listings/listing_id/abc2.jpg']
-        //rating? 
+        amenities: [2,4], 
+        images: ['/assets/images/listings/listing_id/abc.jpg', '/assets/images/listings/listing_id/abc2.jpg'],
+        listing_availabilities_ids: [1,9,10]
       },
     },
     users: {
@@ -43,7 +43,6 @@
         username: "joeshmoe",
         email: "joe@shmoe.com",
         booking_ids: [1],
-        review_ids: [1],
         listing_ids: [2]
       },
       2: {
@@ -51,7 +50,6 @@
         username: "janeshmoe",
         email: "jane@shmoe.com",
         booking_ids: [2],
-        review_ids: [2],
         listing_ids: [1]
       },
     },
@@ -75,14 +73,13 @@
         listing_id: 1,
         start_date: 'SOME UTC TIMESTAMP',
         end_date: 'SOME UTC TIMESTAMP',
-        // is_available: false --add a boolean in here? Still need to work out most the effective way to manage availability/blocked dates but again, once had more sleep... 
+
       },
       2: {
         id: 2,
         listing_id: 1,
         start_date: 'SOME UTC TIMESTAMP',
         end_date: 'SOME UTC TIMESTAMP',
-        // is_available: true
       }
     },
     bookings: {
@@ -111,8 +108,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    duplicate_review: ["You cannot review the same listing twice"],
-    // I'm sure I'll be adding more errors here as I go along
+    listing: ["You cannot review the same listing twice"],
+    booking: ["This listing is not available for your selected dates"],
   },
   session: { currentUserId: 1, currentUserName: 'Joe' }
 }
