@@ -26,7 +26,7 @@
 + `GET /api/bookings/:listing_id/` - returns all bookings for a listing
 + `POST /api/bookings` - create a booking
 + `PATCH /api/bookings/:id/` - updates a booking
-+ `DELETE /api/bookings/:id` - deletes a listing
++ `DELETE /api/bookings/:id` - deletes a booking
 
 ### `reviews`
 + `GET /api/reviews/:listing_id/` - returns all reviews for a listing
