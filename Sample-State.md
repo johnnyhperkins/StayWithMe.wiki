@@ -13,6 +13,7 @@
         lat: 42.948273498,
         long: 91.3123234234,
         price: 23045,
+        rating: 4.3,
         home_type: 2, 
         description: 'lorem ipsum lorem ipsum lorem ipsum',
         max_guests: 4,
@@ -30,6 +31,7 @@
         lat: 42.448273498,
         long: 91.2123234234,
         price: 403045,
+        rating: 1,
         home_type: 6, 
         description: 'lorem ipsum lorem ipsum lorem ipsum',
         max_guests: 1,
@@ -103,7 +105,36 @@
         start_date: 'SOME UTC TIMESTAMP',
         end_date: 'SOME UTC TIMESTAMP',
       }
+    },
+    home_types: {
+      1: {
+        id: 1,
+        name: 'House'
+      },
+      2: {
+        id: 2,
+        name: 'Apartment'
+      },
+      3: {
+        id: 3,
+        name: 'Boat'
+      },
     }
+    amenities: {
+      1: {
+        id: 1,
+        name: 'A/C'
+      },
+      2: {
+        id: 2,
+        name: 'Heat'
+      },
+      3: {
+        id: 3,
+        name: 'Kitchen'
+      },
+    }
+
   },
   ui: {
     loading: true/false
