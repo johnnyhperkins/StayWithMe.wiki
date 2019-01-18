@@ -7,8 +7,9 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/user/:id` - returns the user id and name
++ `GET /api/users/:id` - returns the user id and name
 + `POST /api/users` - creates a new user model
++ `PATCH /api/users/:id` - edits user model
 
 ### `session`
 + `POST /api/session` - log in
