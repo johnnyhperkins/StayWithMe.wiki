@@ -18,7 +18,8 @@
         max_guests: 4,
         amenities: [2, 1, 4], 
         images: ['/assets/images/listings/listing_id/abc.jpg', '/assets/images/listings/listing_id/abc2.jpg'],
-        listing_availabilities_ids: [2,4,5]
+        listing_availabilities_ids: [2,4,5],
+        booking_ids: [2]
       },
       2: {
         id: 2,
@@ -34,7 +35,8 @@
         max_guests: 1,
         amenities: [2,4], 
         images: ['/assets/images/listings/listing_id/abc.jpg', '/assets/images/listings/listing_id/abc2.jpg'],
-        listing_availabilities_ids: [1,9,10]
+        listing_availabilities_ids: [1,9,10],
+        booking_ids: [1]
       },
     },
     users: {
