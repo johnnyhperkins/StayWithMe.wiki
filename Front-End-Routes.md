@@ -22,6 +22,12 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `Listing`
     + `FloatingBookingForm`
     + `Reviews`
++ `/listings/new`
+  + `CreateListingFormContainer`
+    + `ListingForm`
++ `/listings/:id/edit`
+  + `EditListingFormContainer`
+    + `ListingForm`
 + `/users/:user_id/`
   + `Profile`
   + `Bookings`
