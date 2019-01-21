@@ -28,11 +28,11 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/listings/:id/edit`
   + `EditListingFormContainer`
     + `ListingForm`
-+ `/users/:user_id/`
++ `/users/:id/`
   + `Profile`
   + `Bookings`
-+ `/users/:user_id/edit`
++ `/users/:id/edit`
   + `ProfileEditForm`
-+ `/users/:user_id/inbox` //bonus
++ `/users/:id/inbox` //bonus
   + `MessagesIndex`
     + `MessagesIndexItem`
