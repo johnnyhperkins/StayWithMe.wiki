@@ -8,8 +8,6 @@
 
 ### `users`
 + `GET /api/users/:id` - returns the user id and name
-+ `GET /api/users/:user_id/listings` - returns all listings for an individual user
-+ `GET /api/users/:user_id/reviews/` - returns all reviews for an individual user
 + `POST /api/users` - creates a new user model
 + `PATCH /api/users/:id` - edits user model
 
@@ -23,6 +21,7 @@
 + `POST /api/listings` - creates a listing
 + `PATCH /api/listings/:id` - edit a listing
 + `DELETE /api/listings/:id` - remove a listing
++ `GET /api/users/:user_id/listings` - returns all listings for an individual user
 
 ### `bookings`
 + `POST /api/bookings` - create a booking
@@ -35,8 +34,9 @@
 
 ### `reviews`
 + `POST /api/reviews` - create a review
-+ `GET /api/listings/:listing_id/reviews/` - returns all reviews for a listing
 + `PATCH /api/reviews/:id` - edit a review
++ `GET /api/users/:user_id/reviews/` - returns all reviews for an individual user
++ `GET /api/listings/:listing_id/reviews/` - returns all reviews for a listing
 
 + Don't think users or hosts should be able to delete reviews so I've left this off
 
