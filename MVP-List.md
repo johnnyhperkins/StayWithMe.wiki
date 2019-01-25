@@ -12,16 +12,18 @@ StayWithMe is a clone of AirBnB, a ubiquitously recognized platform that allows 
 ### 2. Hosting on Heroku (01/23/2019, .25 day)
   + Setup environment variables, link Github account to auto deploy to Heroku
 
-### 3. Spots (01/24/2019, 2 days)
+### 3. User Profile and Dashboard (01/24/2019, 2 days)
   + Users can: 
-    + create listings with photos, house details, location, price, and availability 
-    + create multiple listings
-    + access a dashboard that displays their listings with links to edit them 
+    + edit their profile, password, etc.
+    + access a dashboard that displays their information
 
-### 4. Bookings (01/28/2019, 2 days)
+### 4. Listings/Bookings (01/26/2019, 4 days)
   + Users can: 
     + reserve spots for selected dates depending on availability
     + see a list of their bookings and cancel them
+  + Users can: 
+    + create listings with photos, house details, location, price, and availability 
+    + create multiple listings
 
 ### 5. Spots search (by location & availability) & Google Maps on search (01/30/2019, 2 days)
   + Users can:
@@ -52,7 +54,6 @@ StayWithMe is a clone of AirBnB, a ubiquitously recognized platform that allows 
 
 ### User Profiles
   + Users can:
-    + add images and edit/update profile information
     + save listings for later review
     + use ActionCable to instantly update and validate information when user edits profile (the way actual AirBnB does)
 
