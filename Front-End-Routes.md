@@ -33,6 +33,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `Bookings`
 + `/users/:id/edit`
   + `ProfileEditForm`
++ `/users/:id/reviews`
+  + `UserReviews`
 + `/users/:id/inbox` //bonus
   + `MessagesIndex`
     + `MessagesIndexItem`
