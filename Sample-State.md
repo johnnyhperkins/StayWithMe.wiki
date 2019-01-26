@@ -4,9 +4,7 @@
 {
   entities: {
     displayed_listing: {
-      1: {
-        ...listing info
-      }
+       id: 1
     }
     listings: {
       1: {
