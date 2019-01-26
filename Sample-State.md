@@ -3,6 +3,11 @@
 ```js
 {
   entities: {
+    displayed_listing: {
+      1: {
+        ...listing info
+      }
+    }
     listings: {
       1: {
         id: 1,
