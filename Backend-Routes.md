@@ -31,6 +31,7 @@
 + `PATCH /api/bookings/:id/pending` - updates to pending status for a booking
 + `DELETE /api/bookings/:id` - deletes a booking
 + `GET /api/listings/:listing_id/bookings/` - returns all bookings for a listing
++ `GET /api/users/:user_id/bookings/` - returns all bookings for a user
 
 ### `reviews`
 + `POST /api/reviews` - create a review
